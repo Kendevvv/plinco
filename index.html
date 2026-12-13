@@ -11,14 +11,17 @@
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:linear-gradient(#7780b51a 1px,transparent 1px),linear-gradient(90deg,#7780b51a 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%)}
 .app{width:96%;max-width:1600px;margin:0 auto;padding:2.2vh 1.2% 5vh;position:relative}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
-.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#7c5cff,#38d9ee);display:grid;place-items:center;color:#080c1c;font-size:23px;font-weight:900;box-shadow:0 0 28px #7c5cff77}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#7c5cff,#38d9ee);display:grid;place-items:center;color:#080c1c;font-size:23px;font-weight:900;box-shadow:0 0 28px #7c5cff77;user-select:none;transition:transform .08s}.logo:active{transform:scale(.93)}
 h1{font-size:19px;letter-spacing:3px;margin:0}.subtitle{font:10px 'DM Mono';letter-spacing:2px;color:var(--muted);margin-top:3px}
-.wallet{display:flex;align-items:center;gap:10px;background:#11172b;border:1px solid var(--line);border-radius:14px;padding:10px 15px;box-shadow:0 0 25px #0005}.wallet small{display:block;color:var(--muted);font:10px 'DM Mono';letter-spacing:1px}.wallet strong{font:700 19px 'DM Mono';color:var(--gold)}
+.wallet{display:flex;align-items:center;gap:9px;background:#11172b;border:1px solid var(--line);border-radius:12px;padding:7px 13px;box-shadow:0 0 20px #0005}.wallet small{display:block;color:var(--muted);font:9px 'DM Mono';letter-spacing:1px}.wallet strong{font:700 16px 'DM Mono';color:var(--gold)}
 .layout{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:1.3%;align-items:start;width:100%}
 .panel{background:linear-gradient(160deg,#141a30ed,#0d1223f2);border:1px solid var(--line);border-radius:19px;box-shadow:0 16px 50px #0005,inset 0 1px #ffffff0b;overflow:hidden}
-.game-head{display:flex;justify-content:space-between;align-items:center;padding:16px 19px;border-bottom:1px solid #ffffff0c}.eyebrow{font:10px 'DM Mono';letter-spacing:2px;color:var(--muted)}.status{color:var(--green);font:10px 'DM Mono';letter-spacing:1px}.board-wrap{padding:12px 14px 0;position:relative}
+.game-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 19px;border-bottom:1px solid #ffffff0c}.eyebrow{font:10px 'DM Mono';letter-spacing:2px;color:var(--muted)}.board-wrap{padding:12px 14px 0;position:relative}
 canvas{display:block;width:100%;height:auto;aspect-ratio:760/590;max-height:72vh;border-radius:14px;background:radial-gradient(ellipse at 50% 35%,#202449 0%,#11172d 52%,#0b1020 100%)}
-.controls{padding:15px 18px 18px;display:grid;grid-template-columns:1.1fr 1fr auto;gap:10px;align-items:end}.field label{display:block;font:10px 'DM Mono';color:var(--muted);letter-spacing:1.3px;margin:0 0 7px 2px}.input-wrap{display:flex;align-items:center;background:#090e1d;border:1px solid #303858;border-radius:11px;padding:0 10px;height:43px}.input-wrap span{color:var(--gold);font:12px 'DM Mono'}.input-wrap input{width:100%;min-width:0;background:transparent;border:0;outline:0;color:white;font:600 15px 'DM Mono';padding:8px}
+.controls{padding:15px 18px 18px;display:grid;grid-template-columns:1.1fr 1.15fr auto;gap:10px;align-items:end}.field label{display:block;font:10px 'DM Mono';color:var(--muted);letter-spacing:1.3px;margin:0 0 7px 2px}.input-wrap{display:flex;align-items:center;background:#090e1d;border:1px solid #303858;border-radius:11px;padding:0 10px;height:43px}.input-wrap span{color:var(--gold);font:12px 'DM Mono'}.input-wrap input{width:100%;min-width:0;background:transparent;border:0;outline:0;color:white;font:600 15px 'DM Mono';padding:8px}
+.multi-step{background:#151d36;border:1px solid #2e385c;color:var(--cyan);width:28px;height:28px;border-radius:7px;font:700 15px 'DM Mono';cursor:pointer;display:grid;place-items:center;flex-shrink:0;transition:.12s}.multi-step:hover:not(:disabled){background:#1f2b4d;border-color:var(--cyan)}.multi-step:disabled{opacity:.3;cursor:not-allowed}
+.input-wrap input[type=number]::-webkit-inner-spin-button,.input-wrap input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+.input-wrap input[type=number]{-moz-appearance:textfield}
 .btn{border:0;border-radius:11px;padding:12px 16px;color:#080d1d;background:linear-gradient(110deg,var(--cyan),#9b8cff);font-weight:800;letter-spacing:.7px;cursor:pointer;transition:.16s;box-shadow:0 0 22px #5bdff333}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}.btn:active{transform:translateY(0)}.btn:disabled{opacity:.4;cursor:not-allowed;transform:none}.btn.secondary{background:#202944;color:#dce4ff;border:1px solid #3a456a;box-shadow:none}.btn.pink{background:linear-gradient(110deg,#ff83ca,#b58aff)}.btn.gold{background:linear-gradient(110deg,#ffe49b,#ffb95e)}
 .side{display:grid;gap:14px}.section{padding:16px}.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:13px}.section-title h2{font-size:12px;letter-spacing:1.6px;margin:0}.tag{font:9px 'DM Mono';color:var(--cyan);border:1px solid #3a7183;padding:4px 7px;border-radius:6px}
 .statgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:#0b1122;border:1px solid #252e4c;border-radius:11px;padding:10px}.stat small{display:block;color:var(--muted);font:9px 'DM Mono';letter-spacing:1px}.stat strong{display:block;margin-top:5px;font:600 16px 'DM Mono'}
@@ -26,18 +29,25 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:760/590;max-height:72vh
 .tabs{display:flex;gap:7px;margin-bottom:12px}.tab{flex:1;background:#0b1122;border:1px solid #293451;color:var(--muted);border-radius:9px;padding:9px 6px;font:10px 'DM Mono';cursor:pointer}.tab.active{color:var(--cyan);border-color:#4a8ca0;background:#142338}
 .scratch-card{background:linear-gradient(145deg,#28204a,#111a36);border:1px solid #65528d;border-radius:14px;padding:12px;position:relative;overflow:hidden}.scratch-card:after{content:"";position:absolute;width:170px;height:170px;border-radius:50%;background:#b27cff18;filter:blur(25px);right:-70px;top:-70px;pointer-events:none}.scratch-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.scratch-top b{font-size:12px;letter-spacing:1px}.scratch-top span{font:9px 'DM Mono';color:var(--gold)}.scratch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.scratch-cell{height:60px;border-radius:9px;border:1px solid #5a5c86;background:linear-gradient(145deg,#73799a,#353d61);display:grid;place-items:center;font-size:22px;position:relative;overflow:hidden;cursor:pointer;user-select:none;box-shadow:inset 0 1px #ffffff55}.scratch-cell:before{content:"✦";color:#d7dcf6;text-shadow:0 0 9px white;font-size:22px}.scratch-cell.revealed{background:#10172c;border-color:#7965a9;box-shadow:inset 0 0 18px #9a6bff22}.scratch-cell.revealed:before{content:none}.scratch-cell .prize{font:700 14px 'DM Mono';color:var(--gold);text-shadow:0 0 12px #ffcf65aa}.scratch-cell .symbol{font-size:21px}.scratch-actions{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}.scratch-actions small{color:var(--muted);font-size:10px;line-height:1.4}.scratch-actions .btn{padding:9px 12px;font-size:10px}
 .history{max-height:150px;overflow:auto}.history-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #ffffff0a;font:10px 'DM Mono';color:var(--muted)}.positive{color:var(--green)!important}.negative{color:#ff8b9e!important}
-.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#697391;font:9px 'DM Mono';padding:14px 3px}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#202944;border:1px solid #59658e;border-radius:12px;padding:11px 17px;z-index:9;box-shadow:0 10px 35px #0009;font-size:12px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+.footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#697391;font:9px 'DM Mono';padding:14px 3px}.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#202944;border:1px solid #59658e;border-radius:12px;padding:11px 17px;z-index:20;box-shadow:0 10px 35px #0009;font-size:12px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
 .modal-back{position:fixed;inset:0;background:#030611bb;display:none;place-items:center;z-index:10;padding:20px}.modal-back.open{display:grid}.modal{width:min(92vw,34rem);max-height:88vh;overflow:auto;background:#121a30;border:1px solid #3a4568;border-radius:18px;padding:20px;box-shadow:0 20px 80px #000b}.modal h3{margin:0 0 8px}.modal p{color:var(--muted);font-size:12px;line-height:1.6}.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:16px}
 .main-nav{display:flex;justify-content:flex-end;gap:8px;margin:0 0 14px}.main-tab{border:1px solid #354061;background:#11182c;color:#d8def8;border-radius:10px;padding:10px 14px;font:10px 'DM Mono';letter-spacing:1px;cursor:pointer}.main-tab:hover{border-color:var(--cyan);color:var(--cyan)}.screen{display:none;width:100%}.screen.active{display:block}.skill-screen{width:100%;min-height:65vh;background:linear-gradient(160deg,#141a30ed,#0d1223f2);border:1px solid var(--line);border-radius:19px;padding:clamp(14px,2.2vw,30px);box-shadow:0 16px 50px #0005}.skill-screen-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}.skill-card{background:#0b1122;border:1px solid #293451;border-radius:13px;padding:14px}.skill-card.unlocked{border-color:#6555a0;box-shadow:inset 0 0 20px #9b75ff12}.skill-card h3{font-size:12px;margin:0}.skill-card p{font-size:10px;color:var(--muted);line-height:1.5;min-height:32px}.skill-meta{font:9px 'DM Mono';color:var(--cyan)}.settings-modal{width:min(92vw,38rem);background:linear-gradient(160deg,#171e37,#0d1223);border:1px solid #48547c;border-radius:20px;padding:clamp(16px,2.4vw,28px);box-shadow:0 24px 90px #000d;max-height:90vh;overflow:auto}.settings-modal h2{margin:0;font-size:17px;letter-spacing:1px}.settings-modal .settings-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #ffffff12;font-size:12px}.settings-modal input[type=range]{accent-color:var(--cyan)}.setting-backdrop{position:fixed;inset:0;background:#030611d9;display:none;place-items:center;z-index:12;padding:3vh 3vw}.setting-backdrop.open{display:grid}.settings-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.settings-actions .btn{width:100%}.rebirth-summary{background:#090d1c;border:1px solid #303858;border-radius:13px;padding:14px;margin-top:14px}.screen-back{margin-bottom:14px}
+
+/* CHEAT MENU STYLES */
+.cheat-modal{border-color:#ff70c8;box-shadow:0 0 60px #ff70c833,0 24px 90px #000e}
+.cheat-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.cheat-grid .btn{padding:10px 12px;font-size:11px;text-align:center}
+.cheat-toggle{display:flex;justify-content:space-between;align-items:center;background:#090d1c;border:1px solid #353f64;border-radius:11px;padding:10px 13px;margin-top:9px;font-size:12px}
+.cheat-toggle input{accent-color:var(--pink);width:16px;height:16px;cursor:pointer}
+
 @media(max-width:900px){.app{width:97%}.layout{grid-template-columns:1fr}.side{grid-template-columns:repeat(2,minmax(0,1fr))}.side .panel:last-child{grid-column:1/-1}}
-@media(max-width:580px){.app{width:100%;padding:1.5vh 2.5% 4vh}header{align-items:flex-start}.wallet{padding:8px 10px}.wallet strong{font-size:15px}h1{font-size:15px}.side{grid-template-columns:1fr}.side .panel:last-child{grid-column:auto}.controls{grid-template-columns:1fr 1fr}.controls .btn{grid-column:1/-1}.board-wrap{padding:8px 7px 0}.game-head{padding:13px}.section{padding:14px}}
+@media(max-width:580px){.app{width:100%;padding:1.5vh 2.5% 4vh}header{align-items:flex-start}.wallet{padding:6px 10px}.wallet strong{font-size:14px}h1{font-size:15px}.side{grid-template-columns:1fr}.side .panel:last-child{grid-column:auto}.controls{grid-template-columns:1fr 1fr}.controls .btn{grid-column:1/-1}.board-wrap{padding:8px 7px 0}.game-head{padding:13px}.section{padding:14px}.cheat-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="app">
 <header>
- <div class="brand"><div class="logo">✦</div><div><h1>MIDNIGHT PLINKO</h1><div class="subtitle">DROP INTO THE UNKNOWN · V 1.0</div></div></div>
- <div class="wallet"><div style="font-size:20px">◈</div><div><small>YOUR BALANCE</small><strong id="balance">1,000</strong></div></div>
+ <div class="brand"><div class="logo" id="secretDiamond">✦</div><div><h1>MIDNIGHT PLINKO</h1><div class="subtitle">DROP INTO THE UNKNOWN · V 1.0</div></div></div>
 </header>
 <nav class="main-nav">
  <button class="main-tab active" id="mainArcade">✦ ARCADE</button>
@@ -47,11 +57,21 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:760/590;max-height:72vh
 <section class="screen active" id="arcadeScreen">
 <div class="layout">
  <main class="panel">
-  <div class="game-head"><div><div class="eyebrow">PLINKO CHAMBER</div><div style="font-size:12px;margin-top:4px;color:#cbd2f4">Choose your stake. Trust the fall.</div></div><div class="status">● SYSTEM ONLINE</div></div>
+  <div class="game-head">
+   <div><div class="eyebrow">PLINKO CHAMBER</div><div style="font-size:12px;margin-top:4px;color:#cbd2f4">Choose your stake. Trust the fall.</div></div>
+   <div class="wallet"><div style="font-size:18px">◈</div><div><small>YOUR BALANCE</small><strong id="balance">1,000</strong></div></div>
+  </div>
   <div class="board-wrap"><canvas id="board" width="760" height="590"></canvas></div>
   <div class="controls">
    <div class="field"><label>BET AMOUNT</label><div class="input-wrap"><span>◈</span><input id="bet" type="number" min="1" step="1" value="10"></div></div>
-   <div class="field"><label>DROP MULTI</label><div class="input-wrap"><input id="multi" value="1 BALL" readonly style="text-align:center"></div></div>
+   <div class="field">
+    <label id="multiLabel">DROP MULTI (MAX: 1)</label>
+    <div class="input-wrap" style="padding:0 6px;gap:4px">
+     <button type="button" class="multi-step" id="multiMinus" title="Decrease balls">−</button>
+     <input id="multiInput" type="number" min="1" max="1" step="1" value="1" style="text-align:center;padding:4px">
+     <button type="button" class="multi-step" id="multiPlus" title="Increase balls">+</button>
+    </div>
+   </div>
    <button class="btn" id="dropBtn">DROP BALL ↘</button>
   </div>
  </main>
@@ -139,14 +159,48 @@ canvas{display:block;width:100%;height:auto;aspect-ratio:760/590;max-height:72vh
  <div style="font-size:10px;color:var(--muted);line-height:1.5;margin-top:10px">New Game erases all progress, including Rebirths and Skill Points. This cannot be undone.</div>
  </div></div>
 <div class="modal-back" id="modal"><div class="modal"><h3 id="modalTitle">Reset all progress?</h3><p id="modalText">This will erase your balance, upgrades, statistics and local save. This action cannot be undone.</p><div class="modal-actions"><button class="btn secondary" id="cancelReset">CANCEL</button><button class="btn pink" id="confirmReset">RESET GAME</button></div></div></div>
+
+<!-- POPUP CHEAT MENU -->
+<div class="setting-backdrop" id="cheatWindow">
+ <div class="settings-modal cheat-modal">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+   <div>
+    <div class="eyebrow" style="color:var(--pink)">DEVELOPER OVERRIDE · UNLOCKED</div>
+    <h2 style="color:var(--gold)">✦ MIDNIGHT CHEAT MENU</h2>
+   </div>
+   <button class="btn secondary" id="closeCheat">✕ CLOSE</button>
+  </div>
+  <div class="cheat-grid">
+   <button class="btn gold" id="cheatAdd10k">+10,000 ◈ COINS</button>
+   <button class="btn gold" id="cheatAdd1m">+1,000,000 ◈ COINS</button>
+   <button class="btn" id="cheatAddSp">+10 SKILL POINTS</button>
+   <button class="btn pink" id="cheatReadyRebirth">UNLOCK REBIRTH NOW</button>
+   <button class="btn secondary" id="cheatResetRent">RESET RENT QUOTA (0)</button>
+   <button class="btn secondary" id="cheatClearRent">ZERO RENT & DEBT</button>
+   <button class="btn secondary" id="cheatMaxLab">MAX ALL UPGRADES</button>
+   <button class="btn secondary" id="cheatResetDaily">RESET DAILY & SCRATCH</button>
+  </div>
+  <label class="cheat-toggle">
+   <span>🔥 Force <b>100x Multiplier</b> on every ball</span>
+   <input type="checkbox" id="cheatForce100x">
+  </label>
+  <label class="cheat-toggle">
+   <span>♾ Unlimited Rent Permits (Ignore Quota)</span>
+   <input type="checkbox" id="cheatNoRentLimit">
+  </label>
+ </div>
+</div>
+
 <script>
 (()=>{
 'use strict';
 const $=id=>document.getElementById(id), canvas=$('board'),ctx=canvas.getContext('2d');
 const STORAGE='midnight_plinko_save_v1';
-const defaults={balance:1000,spent:0,won:0,drops:0,best:0,multiLv:0,pinLv:0,luckLv:0,history:[],lastDaily:'',scratchDate:'',scratchCount:0,shift:1,debt:0,rentDue:500,rentDeadline:0,entrance:false,vip:false,sign:false,lateCount:0,rentCapLv:0,rentUsed:0,rentQuota:25,rebirths:0,skillPoints:0,lifetimeDrops:0,lifetimeWon:0,runDropsForRebirth:0,runWonForRebirth:0,skills:{},volume:65,soundEnabled:true};
+const defaults={balance:1000,spent:0,won:0,drops:0,best:0,multiLv:0,pinLv:0,luckLv:0,history:[],lastDaily:'',scratchDate:'',scratchCount:0,shift:1,debt:0,rentDue:500,rentDeadline:0,entrance:false,vip:false,sign:false,lateCount:0,rentCapLv:0,rentUsed:0,rentQuota:25,rebirths:0,skillPoints:0,lifetimeDrops:0,lifetimeWon:0,runDropsForRebirth:0,runWonForRebirth:0,skills:{},volume:65,soundEnabled:true,selectedBalls:1};
+const MAX_LV={multi:11,pin:2,luck:10,rentCap:10};
 let s={...defaults}, balls=[], slots=[], pins=[], anim=0, lastTime=0, scratchRevealed=0, scratchValues=[], scratchDone=false;
 let scratchActive=false, audioCtx=null, lastPinSound=0;
+let diamondClicks=0, cheatForce100x=false, cheatNoRentLimit=false;
 const W=760,H=590;
 const skillDefs=[
  {id:'deepPockets',name:'Deep Pockets',icon:'◈',desc:'Start each rebirth with +250 coins.',max:3,cost:1},
@@ -194,46 +248,98 @@ function setMainTab(which){
 }
 function buySkill(id){
  const sk=skillDefs.find(x=>x.id===id);if(!sk||skillLevel(id)>=sk.max||s.skillPoints<sk.cost)return;
- s.skillPoints-=sk.cost;s.skills[id]=skillLevel(id)+1;buildBoard();update();updateMeta();save();playSound('buy');toast(sk.name+' upgraded!');
+ s.skillPoints-=sk.cost;s.skills[id]=skillLevel(id)+1;s.selectedBalls=maxBallCount();buildBoard();update();updateMeta();save();playSound('buy');toast(sk.name+' upgraded!');
 }
 function doRebirth(){
  if(s.runDropsForRebirth<100||s.runWonForRebirth<20000)return;
  s.skillPoints++;s.rebirths++;const points=s.skillPoints,skills={...s.skills},rebirths=s.rebirths,lifetimeDrops=s.lifetimeDrops,lifetimeWon=s.lifetimeWon;
  const fresh={...defaults,balance:1000+skillLevel('deepPockets')*250,skillPoints:points,skills,rebirths,lifetimeDrops,lifetimeWon,runDropsForRebirth:0,runWonForRebirth:0,volume:s.volume,soundEnabled:s.soundEnabled};
- s=fresh;balls=[];buildBoard();update();updateMeta();save();playSound('rebirth');toast('REBIRTH COMPLETE · +1 SKILL POINT');
+ s=fresh;s.selectedBalls=maxBallCount();balls=[];buildBoard();update();updateMeta();save();playSound('rebirth');toast('REBIRTH COMPLETE · +1 SKILL POINT');
 }
 function newGame(){
  s={...defaults};balls=[];scratchActive=false;scratchRevealed=0;scratchDone=false;
  localStorage.removeItem(STORAGE);buildBoard();update();updateMeta();save();toast('New game started.');
 }
-function load(){try{const d=JSON.parse(localStorage.getItem(STORAGE)||'null');if(d&&typeof d==='object')s={...defaults,...d};}catch(e){}}
+function load(){
+ try{
+  const d=JSON.parse(localStorage.getItem(STORAGE)||'null');
+  if(d&&typeof d==='object')s={...defaults,...d};
+  s.pinLv=Math.min(MAX_LV.pin,Math.max(0,Number(s.pinLv)||0));
+  s.multiLv=Math.min(MAX_LV.multi,Math.max(0,Number(s.multiLv)||0));
+  s.luckLv=Math.min(MAX_LV.luck,Math.max(0,Number(s.luckLv)||0));
+  s.rentCapLv=Math.min(MAX_LV.rentCap,Math.max(0,Number(s.rentCapLv)||0));
+ }catch(e){}
+}
 function save(){try{localStorage.setItem(STORAGE,JSON.stringify(s));$('saveStatus').textContent='● SAVED';}catch(e){$('saveStatus').textContent='● SAVE ERROR';}}
 function fmt(n){return Math.floor(n).toLocaleString('en-US')}
 function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove('show'),2200)}
-function rows(){return Math.min(12,8+s.pinLv)}
-function ballCount(){return Math.min(24,1+s.multiLv+skillLevel('rapidFire'))}
+function rows(){return Math.min(10,8+Math.min(MAX_LV.pin,s.pinLv))}
+function maxBallCount(){return Math.min(24,1+s.multiLv+skillLevel('rapidFire'))}
+function ballCount(){
+ const maxB=maxBallCount();
+ let chosen=Math.floor(Number(s.selectedBalls||1));
+ if(!Number.isFinite(chosen)||chosen<1)chosen=1;
+ if(chosen>maxB)chosen=maxB;
+ s.selectedBalls=chosen;
+ return chosen;
+}
+function setBallCount(val){
+ const maxB=maxBallCount();
+ let n=Math.floor(Number(val));
+ if(!Number.isFinite(n)||n<1)n=1;
+ if(n>maxB){
+  n=maxB;
+  toast(`Max balls allowed at current level is ${maxB}`);
+ }
+ s.selectedBalls=n;
+ $('multiInput').value=n;
+ update();
+ save();
+}
 function rentQuota(){return 25+s.rentCapLv*10+skillLevel('rentReserve')*5}
 function costs(){return {multi:Math.floor(250*Math.pow(1.85,s.multiLv)),pin:Math.floor(400*Math.pow(1.72,s.pinLv)),luck:Math.floor(600*Math.pow(1.9,s.luckLv)),rentCap:Math.floor(900*Math.pow(1.8,s.rentCapLv))}}
+function syncUpgradeBtn(btnId, isMax, cost){
+ const btn=$(btnId);
+ if(isMax){
+  btn.textContent='MAX';
+  btn.disabled=true;
+ }else{
+  btn.textContent='◈ '+fmt(cost);
+  btn.disabled=s.balance<cost;
+ }
+}
 function update(){
  $('balance').textContent=fmt(s.balance);$('drops').textContent=fmt(s.drops);
  const net=s.won-s.spent;$('profit').textContent=(net>=0?'+':'')+fmt(net);$('profit').style.color=net>=0?'var(--green)':'#ff8b9e';
  $('best').textContent=s.best?s.best.toFixed(2)+'x':'—';$('rowsStat').textContent=rows();
- $('multi').value=ballCount()+' BALL'+(ballCount()>1?'S':'');
- const c=costs();$('multiBuy').textContent='◈ '+fmt(c.multi);$('pinBuy').textContent='◈ '+fmt(c.pin);$('luckBuy').textContent='◈ '+fmt(c.luck);
- $('multiDesc').textContent=`${ballCount()} balls per drop · Lv. ${s.multiLv}`;
- $('pinDesc').textContent=`${rows()} pin rows · Lv. ${s.pinLv}`;
- $('luckDesc').textContent=`+${s.luckLv*2}% chance boost · Lv. ${s.luckLv}`;
- $('dropBtn').disabled=s.balance<betValue()*ballCount()||balls.length>30||s.rentUsed>=rentQuota()||s.rentUsed+ballCount()>rentQuota();
+ const maxB=maxBallCount(), curB=ballCount();
+ $('multiLabel').textContent=`DROP MULTI (MAX: ${maxB})`;
+ $('multiInput').max=maxB;
+ if(document.activeElement!==$('multiInput'))$('multiInput').value=curB;
+ $('multiMinus').disabled=curB<=1;
+ $('multiPlus').disabled=curB>=maxB;
+ $('dropBtn').textContent=curB>1?`DROP ${curB} BALLS ↘`:'DROP BALL ↘';
+ const c=costs();
+ syncUpgradeBtn('multiBuy', s.multiLv>=MAX_LV.multi, c.multi);
+ syncUpgradeBtn('pinBuy', s.pinLv>=MAX_LV.pin, c.pin);
+ syncUpgradeBtn('luckBuy', s.luckLv>=MAX_LV.luck, c.luck);
+ syncUpgradeBtn('rentCapBuy', s.rentCapLv>=MAX_LV.rentCap, c.rentCap);
+ $('multiDesc').textContent=`Max ${maxB} balls per drop · Lv. ${s.multiLv}/${MAX_LV.multi}`;
+ $('pinDesc').textContent=`${rows()} pin rows · Lv. ${s.pinLv}/${MAX_LV.pin}`;
+ $('luckDesc').textContent=`+${s.luckLv*2}% chance boost · Lv. ${s.luckLv}/${MAX_LV.luck}`;
+ const rentBlocked=!cheatNoRentLimit&&(s.rentUsed>=rentQuota()||s.rentUsed+curB>rentQuota());
+ $('dropBtn').disabled=!betValue()||s.balance<betValue()*curB||balls.length>30||rentBlocked;
  $('history').innerHTML=s.history.length?s.history.slice(0,12).map(h=>`<div class="history-row"><span>${h.time} · ${h.mult.toFixed(2)}x</span><b class="${h.delta>=0?'positive':'negative'}">${h.delta>=0?'+':''}${fmt(h.delta)} ◈</b></div>`).join(''):'<div style="color:var(--muted);font-size:11px">No drops yet. Make the first one.</div>';
  $('shiftTag').textContent='SHIFT '+String(s.shift).padStart(2,'0');
  $('rentDue').textContent=fmt(rentAmount())+' ◈';$('debtValue').textContent=fmt(s.debt)+' ◈';
- $('rentTimer').textContent=`${s.rentUsed} / ${rentQuota()}`;
- $('rentBar').style.width=(Math.min(100,s.rentUsed/rentQuota()*100))+'%';
- $('rentMessage').textContent=s.rentUsed>=rentQuota()?'RENT DUE: Pay to unlock the next batch of Plinko drops.':`${rentQuota()-s.rentUsed} ball permits remaining before rent is due.`;
+ $('rentTimer').textContent=cheatNoRentLimit?`${s.rentUsed} / ∞`:`${s.rentUsed} / ${rentQuota()}`;
+ $('rentBar').style.width=(cheatNoRentLimit?0:Math.min(100,s.rentUsed/rentQuota()*100))+'%';
+ $('rentMessage').textContent=cheatNoRentLimit?'CHEAT ACTIVE: Unlimited rent permits enabled.':(s.rentUsed>=rentQuota()?'RENT DUE: Pay to unlock the next batch of Plinko drops.':`${rentQuota()-s.rentUsed} ball permits remaining before rent is due.`);
  $('payRent').disabled=s.balance<rentAmount()+s.debt;
- $('rentCapBuy').textContent='◈ '+fmt(c.rentCap);
- $('rentCapDesc').textContent=`${rentQuota()} balls per rent payment · Lv. ${s.rentCapLv}`;
- $('entranceBuy').textContent=s.entrance?'OWNED ✓':'◈ 2K';$('vipBuy').textContent=s.vip?'OWNED ✓':'◈ 5K';$('signBuy').textContent=s.sign?'OWNED ✓':'◈ 8K';
+ $('rentCapDesc').textContent=`${rentQuota()} balls per rent payment · Lv. ${s.rentCapLv}/${MAX_LV.rentCap}`;
+ $('entranceBuy').textContent=s.entrance?'OWNED ✓':'◈ 2K';$('entranceBuy').disabled=s.entrance||s.balance<2000;
+ $('vipBuy').textContent=s.vip?'OWNED ✓':'◈ 5K';$('vipBuy').disabled=s.vip||s.balance<5000;
+ $('signBuy').textContent=s.sign?'OWNED ✓':'◈ 8K';$('signBuy').disabled=s.sign||s.balance<8000;
  $('entranceDesc').textContent=s.entrance?'Scratch rewards permanently increased by 5%':'Unlock a permanent +5% scratch reward bonus';
  $('vipDesc').textContent=s.vip?'Daily stipend permanently increased':'Increase daily stipend by 150';
  $('signDesc').textContent=s.sign?'Rent permanently reduced by 10%':'Reduce rent pressure by 10%';
@@ -253,28 +359,27 @@ function slotMultiplier(i,n){
 function draw(){
  ctx.clearRect(0,0,W,H);
  const glow=ctx.createRadialGradient(W/2,270,30,W/2,270,380);glow.addColorStop(0,'rgba(111,91,214,.13)');glow.addColorStop(1,'rgba(5,9,22,0)');ctx.fillStyle=glow;ctx.fillRect(0,0,W,H);
- // faint stars
  for(let i=0;i<32;i++){let x=(i*137+41)%W,y=(i*79+17)%430;ctx.fillStyle=`rgba(180,198,255,${.15+(i%4)*.08})`;ctx.fillRect(x,y,2,2)}
- // rails
  ctx.strokeStyle='rgba(126,149,216,.24)';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(105,50);ctx.lineTo(105,448);ctx.moveTo(655,50);ctx.lineTo(655,448);ctx.stroke();
- // pins
  for(const p of pins){ctx.save();ctx.shadowBlur=12;ctx.shadowColor='#77dfff';ctx.fillStyle='#b8efff';ctx.beginPath();ctx.arc(p.x,p.y,4.2,0,Math.PI*2);ctx.fill();ctx.fillStyle='#ffffff';ctx.beginPath();ctx.arc(p.x-1,p.y-1,1.5,0,Math.PI*2);ctx.fill();ctx.restore()}
- // slots
  for(let i=0;i<slots.length;i++){const sl=slots[i],hot=sl.mult>=3;ctx.save();ctx.shadowBlur=hot?19:8;ctx.shadowColor=hot?'#ff70c8':'#61dfff';let grad=ctx.createLinearGradient(0,458,0,510);grad.addColorStop(0,hot?'#9b427f':'#275c79');grad.addColorStop(1,hot?'#47204c':'#152d4a');ctx.fillStyle=grad;roundRect(ctx,sl.x+2,458,sl.w-4,43,8);ctx.fill();ctx.strokeStyle=hot?'#ff9cda':'#62d9ed';ctx.globalAlpha=.65;ctx.stroke();ctx.globalAlpha=1;ctx.fillStyle=hot?'#ffe0f5':'#d7f7ff';ctx.font='bold 14px "DM Mono"';ctx.textAlign='center';ctx.fillText(sl.mult.toFixed(2)+'x',sl.x+sl.w/2,484);ctx.restore()}
  ctx.fillStyle='rgba(151,168,224,.55)';ctx.font='10px "DM Mono"';ctx.textAlign='center';ctx.fillText('LOW RISK',W/2,550);
  ctx.fillStyle='rgba(151,168,224,.45)';ctx.fillText('← SAFE ZONE                         HIGH VOLATILITY →',W/2,570);
- // balls
  for(const b of balls){ctx.save();ctx.shadowBlur=22;ctx.shadowColor='#76efff';const g=ctx.createRadialGradient(b.x-3,b.y-4,1,b.x,b.y,10);g.addColorStop(0,'#fff');g.addColorStop(.3,'#a8f8ff');g.addColorStop(1,'#4a8eff');ctx.fillStyle=g;ctx.beginPath();ctx.arc(b.x,b.y,7,0,Math.PI*2);ctx.fill();ctx.restore()}
  if(!balls.length){ctx.fillStyle='rgba(202,213,255,.3)';ctx.font='11px "DM Mono"';ctx.fillText('READY FOR DROP',W/2,35)}
 }
 function roundRect(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
 function spawnBall(stake){const startX=W/2+(Math.random()-.5)*12;balls.push({x:startX,y:55,vx:(Math.random()-.5)*.5,vy:0,stake,age:0,done:false,path:[]})}
 function drop(){
- const bet=betValue(),count=ballCount();if(s.rentUsed>=rentQuota()){toast('Rent quota reached. Pay rent to continue.');playSound('rent');return}
- if(s.rentUsed+count>rentQuota()){toast('Not enough rent permits for this Multi Drop. Upgrade Rent Capacity or pay rent.');return}
+ const bet=betValue(),count=ballCount();
+ if(!cheatNoRentLimit){
+  if(s.rentUsed>=rentQuota()){toast('Rent quota reached. Pay rent to continue.');playSound('rent');return}
+  if(s.rentUsed+count>rentQuota()){toast('Not enough rent permits for this Multi Drop. Lower ball count or pay rent.');return}
+ }
  if(!bet||bet*count>s.balance){toast('Bet amount exceeds your balance.');return}
  if(balls.length+count>35){toast('Let the current balls finish first.');return}
- s.balance-=bet*count;s.spent+=bet*count;s.rentUsed+=count;
+ s.balance-=bet*count;s.spent+=bet*count;
+ if(!cheatNoRentLimit)s.rentUsed+=count;
  for(let i=0;i<count;i++)setTimeout(()=>spawnBall(bet),i*75);
  update();save();playSound('drop');
 }
@@ -282,8 +387,8 @@ function finishBall(b){
  const slot=slots.reduce((a,c)=>Math.abs(c.x+c.w/2-b.x)<Math.abs(a.x+a.w/2-b.x)?c:a,slots[0]);
  let mult=slot?slot.mult:0.5;
  mult=Math.max(.2,mult*(1+skillLevel('salvageCore')*.05));
- // controlled luck nudges a small portion of outcomes toward adjacent higher return slots
  if((s.luckLv*0.018+skillLevel('pinWhisperer')*.03)&&Math.random()<(s.luckLv*.018+skillLevel('pinWhisperer')*.03)){const idx=slots.indexOf(slot),next=slots[Math.min(slots.length-1,idx+(idx<slots.length/2?-1:1))];if(next)mult=Math.max(mult,next.mult)}
+ if(cheatForce100x)mult=100;
  const payout=Math.floor(b.stake*mult);s.balance+=payout;s.won+=payout;s.drops++;s.lifetimeDrops++;s.lifetimeWon+=payout;s.runDropsForRebirth++;s.runWonForRebirth+=payout;s.best=Math.max(s.best,mult);
  const delta=payout-b.stake,now=new Date();s.history.unshift({time:now.toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'}),mult,delta});s.history=s.history.slice(0,30);
  toast(`${mult.toFixed(2)}x · ${payout?'+':''}${fmt(payout)} ◈`);playSound(mult>=3?'big':'win');update();save();
@@ -298,9 +403,18 @@ function physics(dt){
  balls=balls.filter(b=>b.y<535&&!b.done);
 }
 function loop(t){const dt=lastTime?Math.min(40,t-lastTime):16;lastTime=t;physics(dt);draw();requestAnimationFrame(loop)}
-function buy(type){const c=costs()[type];if(s.balance<c){toast('Not enough coins.');return}
- s.balance-=c;if(type==='multi')s.multiLv=Math.min(11,s.multiLv+1);if(type==='pin')s.pinLv=Math.min(4,s.pinLv+1);if(type==='luck')s.luckLv=Math.min(10,s.luckLv+1);if(type==='rentCap')s.rentCapLv=Math.min(10,s.rentCapLv+1);
- buildBoard();update();save();playSound('buy');toast('Upgrade purchased!')}
+function buy(type){
+ const lvKey=type+'Lv';
+ if(s[lvKey]>=MAX_LV[type]){toast('Already at MAX level!');return}
+ const c=costs()[type];
+ if(s.balance<c){toast('Not enough coins.');return}
+ s.balance-=c;
+ if(type==='multi'){s.multiLv=Math.min(MAX_LV.multi,s.multiLv+1);s.selectedBalls=maxBallCount();}
+ if(type==='pin')s.pinLv=Math.min(MAX_LV.pin,s.pinLv+1);
+ if(type==='luck')s.luckLv=Math.min(MAX_LV.luck,s.luckLv+1);
+ if(type==='rentCap')s.rentCapLv=Math.min(MAX_LV.rentCap,s.rentCapLv+1);
+ buildBoard();update();save();playSound('buy');toast('Upgrade purchased!');
+}
 function dateKey(){const d=new Date();return d.getFullYear()+'-'+d.getMonth()+'-'+d.getDate()}
 function updateDaily(){const claimed=s.lastDaily===dateKey();$('dailyBtn').disabled=claimed;$('dailyBtn').textContent=claimed?'CLAIMED ✓':'CLAIM '+(250+(s.vip?150:0)+skillLevel('dailyBlessing')*100)+' ◈';$('dailyHint').textContent=claimed?'Come back tomorrow for another stipend.':'Available once per day.'}
 function claimDaily(){if(s.lastDaily===dateKey())return;s.lastDaily=dateKey();const reward=250+(s.vip?150:0)+skillLevel('dailyBlessing')*100;s.balance+=reward;update();save();playSound('win');toast('Daily stipend +'+reward+' ◈')}
@@ -309,17 +423,16 @@ function newScratch(){const today=dateKey();if(s.scratchDate!==today){s.scratchD
  if(s.scratchCount>=3){toast('Daily scratch limit reached.');return}
  s.scratchCount++;scratchRevealed=0;scratchDone=false;scratchActive=true;
  const pool=[...symbols,...symbols];scratchValues=Array.from({length:6},()=>pool[Math.floor(Math.random()*pool.length)]);
- // guarantee occasional match without making every ticket a win
  if(Math.random()<.43){const sym=symbols[Math.floor(Math.random()*symbols.length)];const a=Math.floor(Math.random()*6),b=(a+1+Math.floor(Math.random()*5))%6,c=(Math.max(a,b)+1+Math.floor(Math.random()*5))%6;scratchValues[a]=sym;scratchValues[b]=sym;scratchValues[c]=sym}
  document.querySelectorAll('.scratch-cell').forEach((el,i)=>{el.classList.remove('revealed');el.innerHTML='';el.dataset.open='0'});
- $('scratchHint').textContent='Reveal all 6 tiles.\\n3 matching symbols win.'; $('scratchBtn').textContent='NEW TICKET';save();
+ $('scratchHint').textContent='Reveal all 6 tiles.\n3 matching symbols win.'; $('scratchBtn').textContent='NEW TICKET';save();
 }
 function revealCell(el){if(!scratchActive||scratchDone||el.dataset.open==='1')return;const i=Number(el.dataset.i);el.dataset.open='1';el.classList.add('revealed');el.innerHTML=`<span class="symbol">${scratchValues[i]}</span>`;scratchRevealed++;playSound('scratch');
  if(scratchRevealed===6){scratchDone=true;const counts={};scratchValues.forEach(v=>counts[v]=(counts[v]||0)+1);const best=Math.max(...Object.values(counts));let prize=best>=4?500:best===3?180:0;if(prize&&s.entrance)prize=Math.floor(prize*1.05);if(prize&&skillLevel('scratchOracle'))prize=Math.floor(prize*(1+skillLevel('scratchOracle')*.15));if(prize){s.balance+=prize;s.won+=prize;toast(`SCRATCH WIN +${prize} ◈`)}else toast('No match this time. Try again tomorrow.');$('scratchHint').textContent=prize?`You won ${prize} coins!`:'No triple match. Better luck next ticket.';update();save();playSound(prize?'big':'scratch');$('scratchBtn').textContent='NEW TICKET'}
 }
 function rentAmount(){
  const discount=Math.min(.5,skillLevel('rentNegotiator')*.08);
- return Math.max(50,Math.floor(s.rentDue*(s.sign?.9:1)*(1-discount)));
+ return Math.max(0,Math.floor(s.rentDue*(s.sign?.9:1)*(1-discount)));
 }
 function settleRent(){
  const total=rentAmount()+s.debt;
@@ -335,6 +448,38 @@ function buyExpansion(type){
  s.balance-=item.cost;s.spent+=item.cost;s[item.key]=true;update();save();playSound('buy');toast('Arcade expansion unlocked!');
 }
 function switchTab(which){const a=which==='scratch';$('tabScratch').classList.toggle('active',a);$('tabDaily').classList.toggle('active',!a);$('scratchView').style.display=a?'':'none';$('dailyView').style.display=a?'none':''}
+
+// SECRET 29-CLICK TRIGGER ON DIAMOND LOGO
+$('secretDiamond').addEventListener('click',()=>{
+ diamondClicks++;
+ if(diamondClicks===29){
+  diamondClicks=0;
+  $('cheatWindow').classList.add('open');
+  playSound('rebirth');
+  toast('✦ CHEAT MENU UNLOCKED!');
+ }
+});
+
+// CHEAT MENU CONTROLS
+$('closeCheat').addEventListener('click',()=>$('cheatWindow').classList.remove('open'));
+$('cheatWindow').addEventListener('click',e=>{if(e.target===$('cheatWindow'))$('cheatWindow').classList.remove('open')});
+$('cheatAdd10k').addEventListener('click',()=>{s.balance+=10000;update();save();playSound('win');toast('+10,000 ◈ Added')});
+$('cheatAdd1m').addEventListener('click',()=>{s.balance+=1000000;update();save();playSound('big');toast('+1,000,000 ◈ Added')});
+$('cheatAddSp').addEventListener('click',()=>{s.skillPoints+=10;update();updateMeta();save();playSound('buy');toast('+10 Skill Points Added')});
+$('cheatReadyRebirth').addEventListener('click',()=>{s.runDropsForRebirth=Math.max(100,s.runDropsForRebirth);s.runWonForRebirth=Math.max(20000,s.runWonForRebirth);update();updateMeta();save();playSound('win');toast('Rebirth requirements fulfilled!')});
+$('cheatResetRent').addEventListener('click',()=>{s.rentUsed=0;update();save();playSound('tap');toast('Rent ball usage reset to 0')});
+$('cheatClearRent').addEventListener('click',()=>{s.rentDue=0;s.debt=0;s.rentUsed=0;update();save();playSound('win');toast('Rent & Debt cleared!')});
+$('cheatMaxLab').addEventListener('click',()=>{s.multiLv=MAX_LV.multi;s.pinLv=MAX_LV.pin;s.luckLv=MAX_LV.luck;s.rentCapLv=MAX_LV.rentCap;s.entrance=true;s.vip=true;s.sign=true;s.selectedBalls=maxBallCount();buildBoard();update();save();playSound('big');toast('All Lab & Expansions MAXED!')});
+$('cheatResetDaily').addEventListener('click',()=>{s.lastDaily='';s.scratchCount=0;update();save();playSound('tap');toast('Daily Stipend & Scratch tickets reset')});
+$('cheatForce100x').addEventListener('change',e=>{cheatForce100x=e.target.checked;toast('Force 100x: '+(cheatForce100x?'ON':'OFF'))});
+$('cheatNoRentLimit').addEventListener('change',e=>{cheatNoRentLimit=e.target.checked;update();toast('Unlimited Rent Permits: '+(cheatNoRentLimit?'ON':'OFF'))});
+
+// MULTI DROP CONTROLS
+$('multiMinus').addEventListener('click',()=>{setBallCount(ballCount()-1);playSound('tap')});
+$('multiPlus').addEventListener('click',()=>{setBallCount(ballCount()+1);playSound('tap')});
+$('multiInput').addEventListener('change',e=>setBallCount(e.target.value));
+$('multiInput').addEventListener('blur',e=>setBallCount(e.target.value));
+
 $('dropBtn').addEventListener('click',drop);$('bet').addEventListener('input',update);
 $('mainArcade').addEventListener('click',()=>setMainTab('arcade'));$('skillTreeBtn').addEventListener('click',()=>setMainTab('skill'));$('skillBackBtn').addEventListener('click',()=>setMainTab('arcade'));
 $('settingsBtn').addEventListener('click',()=>$('settingsWindow').classList.add('open'));$('closeSettings').addEventListener('click',()=>$('settingsWindow').classList.remove('open'));$('settingsDone').addEventListener('click',()=>$('settingsWindow').classList.remove('open'));$('settingsWindow').addEventListener('click',e=>{if(e.target===$('settingsWindow'))$('settingsWindow').classList.remove('open')});
